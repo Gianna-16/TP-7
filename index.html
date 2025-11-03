@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>TP 7 - Gestor de Estudiantes</title>
+    <link rel="stylesheet" href="assent/style.css">
+</head>
+<body>
+    <nav>
+        <button onclick="crear()">CREAR</button>
+        <button onclick="listar()">LISTAR</button>
+        <button onclick="buscar()">BUSCAR</button>
+    </nav>
+
+    <main>
+        <div id="crear" style="display: none;">
+            <form onsubmit="event.preventDefault(); enviar();">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Nombre">
+
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" placeholder="Apellido">
+
+                <label for="curso">Curso</label>
+                <select id="curso">
+                    <option value="">--Seleccionar curso--</option>
+                    <option value="1A">1A</option>
+                    <option value="1B">1B</option>
+                    <option value="2A">2A</option>
+                    <option value="2B">2B</option>
+                    <option value="3A">3A</option>
+                    <option value="3B">3B</option>
+                    <option value="3A">4A</option>
+                    <option value="3B">4B</option>
+                    <option value="3A">5A</option>
+                    <option value="3B">5B</option>
+                    <option value="3A">6A</option>
+                    <option value="3B">6B</option>
+                    <option value="3A">7A</option>
+                    <option value="3B">7B</option>
+                </select>
+
+                <label for="n1">Nota 1</label>
+                <input type="number" id="n1" min="0" max="10" step="0.1" placeholder="0 - 10">
+
+                <label for="n2">Nota 2</label>
+                <input type="number" id="n2" min="0" max="10" step="0.1" placeholder="0 - 10">
+
+                <label for="n3">Nota 3</label>
+                <input type="number" id="n3" min="0" max="10" step="0.1" placeholder="0 - 10">
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <div id="listar" style="display: none;">
+            <!-- El contenido de la lista lo pone el script.js -->
+        </div>
+
+        <div id="buscar" style="display: none;">
+            <!-- El contenido de búsqueda / datos generales lo pone el script.js -->
+        </div>
+    </main>
+
+    <script src="java.js"></script>
+</body>
+</html> 
